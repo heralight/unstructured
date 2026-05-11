@@ -5,10 +5,12 @@
 #    pip-compile ./ingest/azure.in
 #
 adlfs==2024.4.1
-    # via -r ./ingest/azure.in
-aiohttp==3.9.5
+    # via -r azure.in
+aiohappyeyeballs==2.6.1
+    # via aiohttp
+aiohttp==3.13.4
     # via adlfs
-aiosignal==1.3.1
+aiosignal==1.4.0
     # via aiohttp
 async-timeout==4.0.3
     # via aiohttp
@@ -25,10 +27,10 @@ azure-identity==1.16.1
     # via adlfs
 azure-storage-blob==12.20.0
     # via adlfs
-certifi==2024.6.2
+certifi==2024.7.4
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   requests
 cffi==1.16.0
     # via
@@ -36,7 +38,7 @@ cffi==1.16.0
     #   cryptography
 charset-normalizer==3.3.2
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
 cryptography==42.0.8
     # via
@@ -50,12 +52,12 @@ frozenlist==1.4.1
     #   aiosignal
 fsspec==2024.5.0
     # via
-    #   -c ./ingest/../deps/constraints.txt
-    #   -r ./ingest/azure.in
+    #   -c ../deps/constraints.txt
+    #   -r azure.in
     #   adlfs
 idna==3.7
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
     #   yarl
 isodate==0.6.1
@@ -73,35 +75,42 @@ multidict==6.0.5
     #   yarl
 packaging==23.2
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   msal-extensions
 portalocker==2.8.2
     # via msal-extensions
+propcache==0.4.1
+    # via
+    #   aiohttp
+    #   yarl
 pycparser==2.22
     # via cffi
 pyjwt[crypto]==2.8.0
-    # via msal
+    # via
+    #   msal
+    #   pyjwt
 requests==2.32.3
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   azure-core
     #   azure-datalake-store
     #   msal
 six==1.16.0
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   azure-core
     #   isodate
 typing-extensions==4.12.2
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
+    #   aiosignal
     #   azure-core
     #   azure-storage-blob
 urllib3==1.26.18
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   requests
-yarl==1.9.4
+yarl==1.22.0
     # via aiohttp
