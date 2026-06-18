@@ -6,8 +6,8 @@
 #
 certifi==2024.6.2
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   requests
 cffi==1.16.0
     # via
@@ -15,7 +15,7 @@ cffi==1.16.0
     #   pynacl
 charset-normalizer==3.3.2
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
 cryptography==42.0.8
     # via pyjwt
@@ -23,32 +23,33 @@ deprecated==1.2.14
     # via pygithub
 idna==3.7
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
 pycparser==2.22
     # via cffi
 pygithub==2.3.0
-    # via -r ./ingest/github.in
-pyjwt[crypto]==2.8.0
+    # via -r github.in
+pyjwt[crypto]==2.13.0
     # via pygithub
 pynacl==1.5.0
     # via pygithub
 requests==2.32.3
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   pygithub
 typing-extensions==4.12.2
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   pygithub
+    #   pyjwt
 urllib3==1.26.18
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   pygithub
     #   requests
 wrapt==1.16.0
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   deprecated
