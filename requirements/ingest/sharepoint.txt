@@ -6,14 +6,14 @@
 #
 certifi==2024.6.2
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   requests
 cffi==1.16.0
     # via cryptography
 charset-normalizer==3.3.2
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
 cryptography==42.0.8
     # via
@@ -21,29 +21,35 @@ cryptography==42.0.8
     #   pyjwt
 idna==3.7
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   requests
 msal==1.28.1
     # via
-    #   -r ./ingest/sharepoint.in
+    #   -r sharepoint.in
     #   office365-rest-python-client
 office365-rest-python-client==2.4.2
     # via
-    #   -c ./ingest/../deps/constraints.txt
-    #   -r ./ingest/sharepoint.in
+    #   -c ../deps/constraints.txt
+    #   -r sharepoint.in
 pycparser==2.22
     # via cffi
-pyjwt[crypto]==2.8.0
-    # via msal
+pyjwt[crypto]==2.13.0
+    # via
+    #   msal
+    #   pyjwt
 pytz==2024.1
     # via office365-rest-python-client
 requests==2.32.3
     # via
-    #   -c ./ingest/../base.txt
+    #   -c ../base.txt
     #   msal
     #   office365-rest-python-client
+typing-extensions==4.12.2
+    # via
+    #   -c ../base.txt
+    #   pyjwt
 urllib3==1.26.18
     # via
-    #   -c ./ingest/../base.txt
-    #   -c ./ingest/../deps/constraints.txt
+    #   -c ../base.txt
+    #   -c ../deps/constraints.txt
     #   requests
